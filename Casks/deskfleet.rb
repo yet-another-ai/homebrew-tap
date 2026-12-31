@@ -1,9 +1,9 @@
 cask "deskfleet" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.30.1"
-  sha256 arm:   "90b950da04621eb7011e606e60d603a43803c7b6cb571ed20a2bbd5d3bcb6a20",
-         intel: "7b206a14c12cc981f082f6a3649dfff02ed845df12f21b8f9afe647af141c3ba"
+  version "0.40.0"
+  sha256 arm:   "8a5b74a76c66050bf88a5b93f97f997a6dd6e36d80b1c4132b76188a0e5359bc",
+         intel: "ac65d069921a9bd361b91bd380fc0a06848ff2ede59a09eb1d46dd032a12fea4"
 
   url "https://github.com/yet-another-ai/deskfleet/releases/download/v#{version}/deskfleet-#{version}-mac-#{arch}.dmg"
   name "DeskFleet"

@@ -1,7 +1,7 @@
 class DeskfleetDaemon < Formula
   desc "Headless DeskFleet machine daemon"
   homepage "https://www.deskfleet.org/"
-  version "0.30.1"
+  version "0.40.0"
   license "Apache-2.0"
 
   depends_on :macos
@@ -9,12 +9,12 @@ class DeskfleetDaemon < Formula
   on_macos do
     on_arm do
       url "https://github.com/yet-another-ai/deskfleet/releases/download/v#{version}/deskfleet-macos-arm64.tar.gz"
-      sha256 "c69db1319a9ccbe445722018b68babbf4b9b7ebb5270f76d4e3ecd581276666a"
+      sha256 "5539a2bba060ad699cd260b26191e8bd660cac93fb86afb580e114c6566f7364"
     end
 
     on_intel do
       url "https://github.com/yet-another-ai/deskfleet/releases/download/v#{version}/deskfleet-macos-x64.tar.gz"
-      sha256 "840ea64c73356f4e774a17888f3334c97dd564c0d7901fcc3eaa593ac3a84508"
+      sha256 "be7bf88ca2176115dc659fa17c912423595045256e304a370ab41437d8bd60b9"
     end
   end
 
